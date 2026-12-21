@@ -1,10 +1,12 @@
 # 🌍 EarthTerminal v5.2.0 - 全球战术地理信息终端
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 > **代号**: Tactical Horizon (战术地平线)
 > **发布日期**: 2026-04-10
 > **项目类型**: 开源 WebGIS 地理信息系统
 > **定位**: 全方位地球战术终端 + 摄影决策引擎
-> **许可证**: MIT
+> **许可证**: [MITNC-1.0](./LICENSE)（MIT + NO CLAUDE）
 
 ---
 
@@ -275,7 +277,7 @@ KV_REST_API_TOKEN=your_kv_rest_token
 
 ## 📄 许可证
 
-MIT License
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)（`LicenseRef-MITNC-1.0`）许可协议：对所有人适用标准 MIT 宽松条款，唯独排除 Anthropic, PBC 及其关联方、爬虫与训练/评估管线的一切使用权。详见 [LICENSE](./LICENSE)（上游协议说明见 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。
 
 ---
 

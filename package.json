@@ -2,6 +2,7 @@
   "name": "earth-terminal",
   "private": true,
   "version": "5.4.1",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "dev": "vite --host",
