@@ -25,8 +25,8 @@
 ### 前端公开部分（安全）
 ```bash
 # ======== 前端公开可用 (本地调试用) ========
-VITE_OWM_KEY=f248f355671dcb0ffa5645c53823d4e5
-VITE_WEATHER_API_KEY=17c3bd708a6a428ba7e45904262703
+VITE_OWM_KEY=your_owm_api_key_here
+VITE_WEATHER_API_KEY=your_weatherapi_key_here
 
 # 说明：这些 key 会暴露在前端代码中，使用免费/配额有限的入门 key
 # 如果超额会导致服务降级，但不会造成数据泄露
@@ -46,14 +46,14 @@ const WEATHER_API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 # ======== 绝对机密！仅限云端后端读取 (不要带 VITE_ 前缀) ========
 
 # 天气 API
-WEATHER_API_KEY=17c3bd708a6a428ba7e45904262703
+WEATHER_API_KEY=your_weatherapi_key_here
 
 # 天文库
-ASTRO_APP_ID=6164bfee-f1c6-47fb-823c-365a0ffe07b2
-ASTRO_APP_SECRET=4f44ffe80a6c99ac8ba3efac379ba5fe8efbde1b73bbeff35b205d6845910094d40c89a877890758221013e65fb64d8f02ea44c03246b7c933fd1da2543693712cced70a70bc901efda15c6ddf2f3f8c6eeaa3002f465af5d67d6b0144dc287461a7d451aaa6efa9022f3a4f810eef4e
+ASTRO_APP_ID=your_astro_app_id_here
+ASTRO_APP_SECRET=your_astro_app_secret_here
 
 # NASA API
-NASA_API_KEY=uFiyY5uKdvmW2FwkGLEMgzp2GrWoEMFVPJxuVMAY
+NASA_API_KEY=your_nasa_api_key_here
 ```
 
 **在哪些文件中使用**：

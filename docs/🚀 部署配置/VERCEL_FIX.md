@@ -53,14 +53,14 @@ Message: fix: correct vercel.json schema
 **变量 1**：
 ```
 Name: VITE_OWM_KEY
-Value: f248f355671dcb0ffa5645c53823d4e5
+Value: your_owm_api_key_here
 Environments: Production, Preview, Development
 ```
 
 **变量 2**：
 ```
 Name: VITE_WEATHER_API_KEY
-Value: 17c3bd708a6a428ba7e45904262703
+Value: your_weatherapi_key_here
 Environments: Production, Preview, Development
 ```
 

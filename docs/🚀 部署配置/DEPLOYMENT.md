@@ -49,8 +49,8 @@ vercel
 在 Vercel 项目设置中添加以下环境变量：
 
 ```
-VITE_OWM_KEY=f248f355671dcb0ffa5645c53823d4e5
-VITE_WEATHER_API_KEY=17c3bd708a6a428ba7e45904262703
+VITE_OWM_KEY=your_owm_api_key_here
+VITE_WEATHER_API_KEY=your_weatherapi_key_here
 ```
 
 **注意**：不要将 `.env` 文件提交到 GitHub（已在 `.gitignore` 中）
